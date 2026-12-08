@@ -1,0 +1,6 @@
+{
+  "name": "Vivek Kumar & Manshi Sinha — Wedding Invitation",
+  "description": "A handcrafted traditional Indian wedding invitation celebrating Vivek Kumar and Manshi Sinha on 28 February 2027, featuring Ram Mandir temple artistry, stacked ceremony cards, family photo gallery, calendar, countdown, and RSVP.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
