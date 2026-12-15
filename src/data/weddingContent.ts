@@ -7,6 +7,7 @@ export interface EventCopy {
   time: string;
   venue: string;
   mapsQuery: string;
+  mapsUrl?: string;
   isoStart: string;
   isoEnd: string;
   calendarDay: number;
@@ -183,6 +184,8 @@ export const FAMILY_PHOTOS: PhotoItem[] = [
 const PHUSRO_ADDRESS = 'Phusro, Jharkhand 829144';
 const GIRIDIH_ADDRESS =
   'Road, Giridih JP Nagar, Karabala Rd, Jai Prakash Nagar, Giridih, Jharkhand 815302';
+export const WEDDING_MAP_URL =
+  'https://maps.app.goo.gl/auQqbqLYmv5NZufT9?g_st=aw';
 
 export const WEDDING_CONTENT: Record<Language, WeddingCopy> = {
   en: {
@@ -272,6 +275,7 @@ export const WEDDING_CONTENT: Record<Language, WeddingCopy> = {
         venue: GIRIDIH_ADDRESS,
         mapsQuery:
           'Karabala Rd, Jai Prakash Nagar, Giridih, Jharkhand 815302',
+        mapsUrl: WEDDING_MAP_URL,
         isoStart: '20270228T190000',
         isoEnd: '20270301T010000',
         calendarDay: 28,
@@ -441,6 +445,7 @@ export const WEDDING_CONTENT: Record<Language, WeddingCopy> = {
         venue: 'रोड, गिरिडीह जेपी नगर, करबला रोड, जय प्रकाश नगर, गिरिडीह, झारखंड 815302',
         mapsQuery:
           'Karabala Rd, Jai Prakash Nagar, Giridih, Jharkhand 815302',
+        mapsUrl: WEDDING_MAP_URL,
         isoStart: '20270228T190000',
         isoEnd: '20270301T010000',
         calendarDay: 28,

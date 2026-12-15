@@ -88,9 +88,11 @@ const StackedCardItem: React.FC<{
     objectPos: 'object-top',
   };
 
-  const mapsUrl = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(
-    event.mapsQuery
-  )}`;
+  const mapsUrl =
+    event.mapsUrl ??
+    `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(
+      event.mapsQuery
+    )}`;
 
   const stickyTop = 12 + index * 5;
 

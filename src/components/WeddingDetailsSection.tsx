@@ -1,7 +1,7 @@
 import React from 'react';
 import { motion } from 'motion/react';
 import { MapPin, Navigation } from 'lucide-react';
-import { WeddingCopy } from '../data/weddingContent';
+import { WeddingCopy, WEDDING_MAP_URL } from '../data/weddingContent';
 import { CornerFiligree, LotusDivider } from './OrnamentalArtwork';
 import { RoyalSideBackdrop } from './RoyalSideBackdrop';
 
@@ -15,10 +15,6 @@ export const WeddingDetailsSection: React.FC<WeddingDetailsSectionProps> = ({ co
   const phusroMap =
     'https://www.google.com/maps/search/?api=1&query=' +
     encodeURIComponent('Phusro, Jharkhand 829144');
-  const giridihMap =
-    'https://www.google.com/maps/search/?api=1&query=' +
-    encodeURIComponent('Karabala Rd, Jai Prakash Nagar, Giridih, Jharkhand 815302');
-
   return (
     <footer
       id="details"
@@ -81,7 +77,7 @@ export const WeddingDetailsSection: React.FC<WeddingDetailsSectionProps> = ({ co
               </p>
             </div>
             <a
-              href={giridihMap}
+              href={WEDDING_MAP_URL}
               target="_blank"
               rel="noopener noreferrer"
               className="mt-5 inline-flex items-center justify-center gap-2 min-h-[44px] px-5 py-2.5 rounded-full bg-[#5E121D] hover:bg-[#741926] text-[#FFF8E7] text-xs font-display tracking-[0.12em] uppercase transition-colors"
